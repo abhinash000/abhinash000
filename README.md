@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=20&duration=3000&pause=800&color=00FFCC&center=true&vCenter=true&width=700&lines=Undergraduate+Developer;Cybersecurity+%7C+Full+Stack+%7C+Systems;Rust+%7C+Linux+%7C+Next.js;Learning+OS+Development+%26+Ethical+Hacking"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=20&duration=3000&pause=800&color=00FFCC&center=true&vCenter=true&width=700&lines=Developer;Cybersecurity+%7C+Full+Stack+%7C+Systems;Rust+%7C+Linux+%7C+Next.js;Learning+OS+Development+%26+Ethical+Hacking"/>
 </p>
 
 ---
